@@ -1,0 +1,24 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.2.13f1
+CRC: 469775657
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 9491b43514149872c75d56c2d04d084d
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 4afb0d898c1c22a5e88248733bd69457
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: b357b0b34af4c92a5622f35adffe3a67
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/BSBH/Shaders/Example/Example.shadergraph
+- Assets/BSBH/Shaders/Example/NECESSARY.mat
+Dependencies: []
